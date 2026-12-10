@@ -1,6 +1,6 @@
 # Urbano · Proyecto final de Calidad de Software
 
-Tienda académica de ropa y suite funcional Java/Selenium para Google Chrome y Microsoft Edge. Las compras son simuladas. Los precios están expresados en soles.
+Proyecto académico de Tienda de ropa y suite funcional Java/Selenium para Google Chrome y Microsoft Edge. Las compras son simuladas. Los precios están expresados en soles.
 
 ## Ejecutar desde IntelliJ IDEA en Windows
 
