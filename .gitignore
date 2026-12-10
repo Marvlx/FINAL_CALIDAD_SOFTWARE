@@ -1,0 +1,5 @@
+/target/
+/.idea/
+/.docs-build/
+*.iml
+/tienda/datos/*.sqlite3*

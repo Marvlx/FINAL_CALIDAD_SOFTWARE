@@ -1,0 +1,8 @@
+test_checkout_persiste_y_evita_segunda_compra (__main__.ReglasTienda.test_checkout_persiste_y_evita_segunda_compra) ... ok
+test_denegacion_de_acceso (__main__.ReglasTienda.test_denegacion_de_acceso) ... ok
+test_logout_invalida_sesion_y_conserva_carrito (__main__.ReglasTienda.test_logout_invalida_sesion_y_conserva_carrito) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.016s
+
+OK

@@ -1,0 +1,9 @@
+Caso,Navegador,Segundos,Resultado
+unknownEmail,Chrome,2.838,Aprobado
+unknownEmail,Edge,2.283,Aprobado
+wrongPassword,Chrome,2.697,Aprobado
+wrongPassword,Edge,2.704,Aprobado
+duplicateRegistration,Chrome,2.464,Aprobado
+duplicateRegistration,Edge,2.514,Aprobado
+purchase,Chrome,5.322,Aprobado
+purchase,Edge,5.01,Aprobado
